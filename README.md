@@ -1,7 +1,6 @@
-### Hi there <img width="35" src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/waving.gif">, i am Yohanes Rizky Gumilir
+### Hi there 👋 , i am Yohanes Rizky Gumilir
 
----
- I am  a Mobile Developer at AGIT and Freelance Music Arranger & Video Editor 
+Experienced mobile developer with a background in Android and iOS development. Proficient in Kotlin, Swift, and Jetpack Compose, with strong expertise in mobile app development across different platforms. Passionate about technology, music, videography, and photography, with an eagerness to learn and adapt to new trends.
 
 <p align="left">
       <a href="https://www.linkedin.com/in/yorigum/" target="blank"><img align="center"
@@ -11,9 +10,10 @@
          src="https://img.shields.io/badge/gmail-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"
          alt="yohanes" height="30"/></a>
     </p>
+    
 
 ## My Skills
-[![My Skills](https://skillicons.dev/icons?i=kotlin,swift,flutter,net,visualstudio,vscode,ps,pr)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kotlin,swift,visualstudio,vscode,ps,pr)](https://skillicons.dev)
 
 ## &#x1f4c8; My GitHub Stats
   <p align="left">
@@ -28,7 +28,6 @@
           </a>
        </p>
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="azzar's Activity Graph" src="https://activity-graph.herokuapp.com/graph/?username=yorigum&bg_color=000&color=fff&line=00E676&point=fff&hide_border=true" /></a>
 <!--
 **yorigum/yorigum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
