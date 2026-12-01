@@ -1,80 +1,70 @@
-### Hi there 👋, I'm Yohanes Rizky Gumilir!
+### Hi, I'm Yohanes Rizky Gumilir
 
-<a href="https://www.linkedin.com/in/yorigum/" target="_blank">
-  <img align="right" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="mailto:yoriworks@gmail.com" target="_blank">
-  <img align="right" alt="Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
+**Android Mobile Developer** based in Jakarta, Indonesia. I build production Android applications with Kotlin, Jetpack Compose, and Clean Architecture.
 
-I'm a passionate **Android Developer** from Jakarta, Indonesia, specializing in creating intuitive and high-performance mobile applications using **Kotlin** and **Jetpack Compose**.
+<p align="left">
+  <a href="https://yorigum.xyz">
+    <img src="https://img.shields.io/badge/Portfolio-yorigum.xyz-0069d2?style=flat-square" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/yorigum/">
+    <img src="https://img.shields.io/badge/LinkedIn-yorigum-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://medium.com/@yohanesrizky">
+    <img src="https://img.shields.io/badge/Medium-@yohanesrizky-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="mailto:yoriworks@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yoriworks@gmail.com-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-**📄 About Me**
+### Core Android Stack
 
-* 🚀 With over 5 years of experience, I have a proven track record in designing, developing, and deploying innovative mobile solutions.
-* 📱 Proficient in the full mobile development lifecycle, from concept to deployment on the Google Play Store.
-* 💡 I'm particularly interested in Clean Architecture, UI/UX excellence, and optimizing app performance.
-* 🌍 My goal is to contribute to impactful international projects in a remote capacity.
+| Area                    | Technologies                                                                           |
+| ----------------------- | -------------------------------------------------------------------------------------- |
+| **Languages**           | Kotlin, Swift, Java, TypeScript                                                        |
+| **UI & Architecture**   | Jetpack Compose, Clean Architecture, MVI / MVVM, Coroutines & Flow                     |
+| **DI & Persistence**    | Hilt, Koin, Room / SQLite                                                              |
+| **APIs & Integrations** | Apollo GraphQL, Retrofit, OkHttp, Firebase, Google Maps SDK                            |
+| **Hardware & Tooling**  | Thermal Printer Protocols (`ZPL`, `ESC/POS`, `CPCL`), Android Studio, Git, Jira, Figma |
 
-**🛠️ My Tech Stack**
+---
 
-* **Languages:** Kotlin, Swift, Java, JavaScript
-* **Frameworks & SDKs:** Jetpack Compose, Android SDK, Coroutines, Retrofit, Room, Koin
-* **Architecture:** MVVM, MVI, Clean Architecture, SOLID Principles
-* **Tools:** Android Studio, Git, GitHub, Jira
+### Selected Production Experience
 
-**🏆 Highlighted Projects**
+**Astra Salesman & Workshop Apps | PT. Astra Graphia Information Technology (AGIT)**  
+*Android Mobile Developer • June 2022 - Present*  
 
-* **Internal Project @ Astra Graphia Information Technology**
-    * Significantly contributed to this key component of Astra's frontliner mobile solutions, which received an Asian Technology Excellence Award for its impact on operational productivity and customer experience in the automotive sector ([source](https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-award)).
-    * Developed and refined the user interface for key sections of the Salesman App, focusing on enhancing user experience and contributing to an accelerated development lifecycle for faster feature delivery.
-    * **Technologies:** Kotlin, Jetpack Compose, Koin, MVVM.
-    * *(Note: This is a private repository)*
-* **P2P Fintech Mobile App (Ezeelink Indonesia)**
-    * Maintained and enhanced features for a P2P fintech mobile application on Android using Kotlin, improving functionality and user engagement.
-    * Addressed and resolved critical issues to ensure app reliability and performance.
-    * **Technologies:** Kotlin, Android SDK.
-    * *(Note: Proprietary application)*
+- Contributed to Astra's Salesman (Sales) and Workshop (After-Sales) dealer apps, including Kotlin and Jetpack Compose UI modules backed by Clean Architecture and Hilt.
+- Implemented Maps integration for field workflows and built an internal mobile printer library supporting `ZPL`, `ESC/POS`, and `CPCL` command protocols.
+- The Salesman App received the Asian Technology Excellence Award ([Asian Business Review coverage](https://asianbusinessreview.com/event-news/astra-wins-2-accolades-asian-technology-excellence-awards)).
+- *Note: Internal enterprise codebase protected by NDA; architecture walkthroughs available during technical interviews.*
 
-**🌱 I'm currently learning/exploring:**
+**Fintech KYC & P2P Lending Platform | Ezeelink Indonesia**  
+*Mobile Application Developer (Android & iOS) • Feb 2020 - June 2022*  
 
-* Advanced Jetpack Compose animations
-* New AI tools and their application in mobile development
-* Web3 technologies and their potential in the mobile space
+- Built and maintained mobile KYC verification flows and P2P transaction features in Kotlin on Android.
+- Handled Swift feature updates and production bug fixes on iOS ([Ezeelink on Apple App Store](https://apps.apple.com/us/app/ezeelink/id1009099732)).
 
-**📫 How to reach me:**
+---
 
-* LinkedIn: [https://www.linkedin.com/in/yorigum](https://www.linkedin.com/in/yorigum)
-* Email: yoriworks@gmail.com
-## My Skills
-[![My Skills](https://skillicons.dev/icons?i=kotlin,swift,visualstudio,vscode,ps,pr)](https://skillicons.dev)
+### Latest Articles
 
-## &#x1f4c8; My GitHub Stats
-  <p align="left">
-           <a href="https://github.com/yorigum/">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yorigum&langs_count=6&theme=gruvbox&layout=compact&hide_border=true" alt="yorigum :: Top Langs" /></a>         
-       </p>
-       </br>
-        <p align="left">
-          <a href="https://github.com/yorigum/">
-          <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=yorigum&show_icons=true&theme=gruvbox&hide_border=true" />
-          <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=yorigum&theme=gruvbox&hide_border=true" />
-          </a>
-       </p>
+<!-- BLOG-POST-LIST:START -->
 
-<!--
-**yorigum/yorigum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [Unlocking Productive Potential with Comet: Inside My Favorite AI-Powered Research & Productivity](https://medium.com/@yohanesrizky/unlocking-productive-potential-with-comet-inside-my-favorite-ai-powered-research-productivity-1dcc1b3aa809)
 
-Here are some ideas to get you started:
+- [Why Sound is the Soul of Your Creative Project (and How to Get It Perfect)](https://medium.com/@yohanesrizky/why-sound-is-the-soul-of-your-creative-project-and-how-to-get-it-perfect-ec9c76e0ce03)
+  
+  <!-- BLOG-POST-LIST:END -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### GitHub Stats
+
+<p align="left">
+  <a href="https://github.com/yorigum/">
+    <img src="https://streak-stats.demolab.com?user=yorigum&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
