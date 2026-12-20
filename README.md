@@ -3,7 +3,7 @@
 **Android Mobile Developer** based in Jakarta, Indonesia. I build production Android applications with Kotlin, Jetpack Compose, and Clean Architecture.
 
 <p align="left">
-  <a href="https://yorigum.xyz">
+  <a href="https://dev.yorigum.xyz">
     <img src="https://img.shields.io/badge/Portfolio-yorigum.xyz-0069d2?style=flat-square" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/yorigum/">
